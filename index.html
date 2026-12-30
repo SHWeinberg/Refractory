@@ -24,7 +24,7 @@ header{display:flex;align-items:center;padding:6px 16px;background:var(--wine);h
 </style>
 <header><canvas id="ecg" role="img" aria-label="Live electrogram of the nearby tissue"></canvas>
 <div class="stat"><span id="ions">0/0</span><small>calcium</small></div><div class="stat"><span id="time">0:00</span><small>time</small></div>
-<button id="mute" aria-pressed="false" aria-label="Sound"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9v6h4l5 4V5L8 9z" fill="currentColor"/><path id="wv" d="M16 9q2.5 3 0 6M18.5 6.5q5 5.500 0 11"/></svg></button><button id="menu">Menu</button></header>
+<button id="mute" aria-pressed="false" aria-label="Mute sound"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9v6h4l5 4V5L8 9z" fill="currentColor"/><path id="wv" d="M16 9q2.5 3 0 6M18.5 6.5q5 5.500 0 11"/></svg></button><button id="menu">Menu</button></header>
 <style>
 main{position:relative;flex:1;overflow:hidden;background:var(--rose)}
 #view{position:absolute;top:0;right:0;bottom:0;left:0;width:100%;height:100%;display:block}
@@ -43,7 +43,7 @@ h1{font:400 52px/1 'Lilita One',Nunito,sans-serif;font:400 clamp(44px,12vw,84px)
 #go:active{transform:translateY(4px);box-shadow:0 1px 0 #b97a10}
 </style>
 <main><canvas id="view"></canvas><div id="hint" role="status" hidden></div>
-<div id="card"><h1 id="ttl">Refractory</h1><p id="msg">You are Sino, a pacemaker cell. Tissue holds your weight only while it is excited. Pace it, ride the wave, and reach the AV node before it recovers.</p><button id="go">Play</button><button id="go2" hidden>Replay</button><div id="lv"><span>Levels</span><button id="l1">1</button><button id="l2">2</button><button id="l3">3</button><button id="l4">4</button><button id="l5">5</button><button id="l6">6</button><button id="l7">7</button><button id="l8">8</button></div><button id="ab">About and teaching notes</button><p id="by">Created by Seth H. Weinberg, <a href="https://bme.osu.edu/weinberg-lab-computational-physiology" target="_blank" rel="noopener">Weinberg Lab</a></p></div></main>
+<div id="card"><h1 id="ttl">Refractory</h1><p id="msg">Run, jump, and pace your way through a beating heart. Ride the wave. Mind the refractory period.</p><button id="go">Play</button><button id="go2" hidden>Replay</button><div id="lv"><span>Levels</span><button id="l1">1</button><button id="l2">2</button><button id="l3">3</button><button id="l4">4</button><button id="l5">5</button><button id="l6">6</button><button id="l7">7</button><button id="l8">8</button></div><button id="ab">About and teaching notes</button><p id="by">Created by Seth H. Weinberg, <a href="https://bme.osu.edu/weinberg-lab-computational-physiology" target="_blank" rel="noopener">Computational Physiology Lab</a></p></div></main>
 <style>
 #about{position:fixed;top:0;right:0;bottom:0;left:0;z-index:5;background:var(--cream);color:var(--wine);display:flex;flex-direction:column;-webkit-user-select:text;user-select:text;-webkit-touch-callout:default}
 #about[hidden]{display:none}
@@ -79,7 +79,7 @@ h1{font:400 52px/1 'Lilita One',Nunito,sans-serif;font:400 clamp(44px,12vw,84px)
 <h3>Capsules</h3><ul><li><b>+ Hypertrophy:</b> you grow and survive one hit.</li><li><b>K, potassium channel blocker:</b> action potentials last longer for 12 seconds.</li><li><b>E, epinephrine:</b> you run faster and jump higher for 10 seconds.</li><li><b>t, tPA:</b> five doses to dissolve clot in level 8.</li></ul>
 <h3>Calcium</h3><p>Each calcium raises your jump, up to a load of 6. Above 6, Sino fires nearby tissue on his own. Each Pace spends one.</p>
 <h3>The strip at the top</h3><p>It is a simplified electrogram. It moves whenever nearby tissue activates.</p>
-<h3>Credits</h3><p>Created by Seth H. Weinberg. Learn more about cardiac electrophysiology research at the <a href="https://bme.osu.edu/weinberg-lab-computational-physiology" target="_blank" rel="noopener">Weinberg Lab for Computational Physiology</a>.</p></section>
+<h3>Credits</h3><p>Created by Seth H. Weinberg. Learn more about cardiac electrophysiology research at the <a href="https://bme.osu.edu/weinberg-lab-computational-physiology" target="_blank" rel="noopener">Computational Physiology Lab</a>.</p></section>
 <section role="tabpanel" aria-labelledby="t1" hidden><h3>Eight levels</h3><div class="row"><p><b>1. Atrium</b><br>Pacing, refractoriness, scar, ectopic beats, and a reentry loop</p><button class="pl" data-l="1">Play</button></div><div class="row"><p><b>2. The rotor</b><br>Colliding waves and a spiral wave, stopped by an ablation line</p><button class="pl" data-l="2">Play</button></div><div class="row"><p><b>3. Purkinje network</b><br>Fast fibers, one-way block, long QT tissue, fibrillation, and defibrillation</p><button class="pl" data-l="3">Play</button></div><div class="row"><p><b>4. Beating ventricle</b><br>Contraction, calcium, and heart valves</p><button class="pl" data-l="4">Play</button></div><div class="row"><p><b>5. Gap junctions</b><br>Cell-to-cell coupling, ephaptic coupling, and rerouted waves</p><button class="pl" data-l="5">Play</button></div><div class="row"><p><b>6. Alternans</b><br>Long and short beats, in phase and out of phase</p><button class="pl" data-l="6">Play</button></div><div class="row"><p><b>7. AV node</b><br>Wenckebach block and accessory pathways</p><button class="pl" data-l="7">Play</button></div><div class="row"><p><b>8. Ischemia</b><br>Oxygen supply, slowed conduction, and a clot</p><button class="pl" data-l="8">Play</button></div></section>
 <section role="tabpanel" aria-labelledby="t2" hidden><h3>Try it: when does reentry survive?</h3><p>A wave keeps circling only if its wavelength fits inside the circuit with room to spare. Change the tissue and see.</p>
 <div id="ringbox"><canvas id="ringc" role="img" aria-label="A wave of excitation circling a ring of cells"></canvas><label for="rp">Refractory period <span id="rpv"></span></label><input id="rp" type="range" min="1" max="5" step="0.1" value="2.4"><label for="cv">Conduction velocity <span id="cvv"></span></label><input id="cv" type="range" min="4" max="20" step="1" value="10"><p id="rmsg" role="status"></p><button id="again">Start a new wave</button></div>
@@ -437,13 +437,11 @@ const L7=[
 '########################',
 '########################']},
 {p:"t",cl:3.2,node:1.7,kind:"kent",tense:1,view:26,mid:16.5,hint:"Hidden pathway: 1 of these 5 sheaths conducts. On each beat, the floor sparks first beneath it. Stand there and press "+(touch?"Burn.":"X."),rows:[
-'........o....o....o.................',
-'....................................',
 '...Pttttttttttttttttttttttttt.......',
 '...t....k....k....k....k...k........',
 '...t....k....k....k....k...k........',
 '...n....k....k....k....k...k........',
-'...t....k....k....k....k...k........',
+'...t....k.o..k.o..k.o..k...k........',
 '...t....k....k....k....k...k........',
 '.C.t....k....k....k....k...k.....G..',
 '###uuuuuuuuuuuuuuuuuuuuuuuuuu#######',
@@ -518,7 +516,7 @@ for(const t of tis)if(t.push)t.src=tis.filter(q=>q.c==='P'&&q.y===t.y&&q.x<=t.x)
 for(const q of gates.values())q.ref=tis.filter(t=>q.c==='V'?t.c==='P'&&t.x<q.x:t.x===q.x&&t.c==='t').sort((a,b)=>b.x-a.x)[0];
 for(const q of gates.values())if(q.c==='D'){const left=k=>tis.filter(t=>t.c===k&&t.x<q.x).sort((a,b)=>b.x-a.x)[0];q.node=left('n');q.pm=left('P')}
 if(arena&&arena.kind==='kent')arena.live=Math.random()*5|0;if(arena&&arena.kind==='pace'){arena.side=1;arena.next=1.5;arena.shot=4}
-for(const t of tis)t.nb=[[1,0],[-1,0],[0,1],[0,-1]].map(([a,b])=>tm.get(key(t.x+a,t.y+b))).filter(n=>n&&!(n.c==='n'&&t.y>n.y||t.c==='n'&&n.y<t.y||n.c==='k'&&t.c==='u'||t.c==='>'&&n.x<t.x||t.c==='<'&&n.x>t.x||n.c==='>'&&t.x>n.x||n.c==='<'&&t.x<n.x));
+for(const t of tis)t.nb=[[1,0],[-1,0],[0,1],[0,-1]].map(([a,b])=>tm.get(key(t.x+a,t.y+b))).filter(n=>n&&!(n.c==='n'&&(t.y>n.y||t.x>n.x)||t.c==='n'&&n.y<t.y||n.c==='k'&&t.c==='u'||t.c==='>'&&n.x<t.x||t.c==='<'&&n.x>t.x||n.c==='>'&&t.x>n.x||n.c==='<'&&t.x<n.x));
 ring=tis.filter(t=>t.c==='R'||t.c==='s');
 if(boss&&boss.fib);
 else if(boss){for(const t of ring){const f=((-1.2-Math.atan2(t.y+.5-boss.y,t.x+.5-boss.x))/6.28319%1+1)%1;t.a=f*SH.T;t.fired=t.a>=t.D}
@@ -572,7 +570,7 @@ function fibrillate(dt){boss.next-=dt;if(boss.next>0)return;
 const armed=()=>!!boss&&!!boss.fib&&boss.phase===0&&sites.every(z=>z.on);
 /* The shock activates every cell at once, so all of them recover together and no wave survives */
 function shock(){boss.phase=1;boss.next=4.4;st.flash=.5;for(const t of ring){t.A=1.8;t.R=.6;t.D=.07;t.M=.1;t.a=0;t.fired=true}fast+=6;say('Shock delivered. Hold on to a ledge.',4);beep(80,40,.6,'sawtooth',.16);beep(1400,200,.25,'square',.06)}
-function nearest(x,y,r,f=0){let b=null,bd=r;for(const t of tis){if(t.burnt||t.path!==undefined||!open(t))continue;const dx=t.x+.5-x,dy=t.y+.5-y;const d=Math.hypot(dx,dy)+(f&&dx*f<0?1.5:0);if(d<bd){bd=d;b=t}}return b}
+function nearest(x,y,r,f=0){let b=null,bd=r;for(const t of tis){if(t.burnt||t.c==='n'||t.path!==undefined||!open(t))continue;const dx=t.x+.5-x,dy=t.y+.5-y;const d=Math.hypot(dx,dy)+(f&&dx*f<0?1.5:0);if(d<bd){bd=d;b=t}}return b}
 function pace(){if(st.mode!=='play'||st.dead||st.cool>0)return;st.cool=.25;if(armed())return shock();{const p=sheath();if(p!==null)return ablate(p);if(canLyse())return lyse()}const t=nearest(pl.x,pl.y,3.4,pl.f);
  if(!t){say('No tissue in reach.');return}
  const ok=resting(t)>=0;parts.push({k:ok?'ring':'fizz',x:t.x+.5,y:t.y+.5,l:.45,m:.45});
@@ -589,7 +587,7 @@ function overload(dt){if(st.relX>0)st.relX-=dt;if(st.ca<=SAFE||st.dead){st.rel=M
 const shutOut=()=>(boss&&!st.term)||(arena&&!arena.done);
 const sheath=()=>{if(!arena||arena.kind!=='kent'||arena.done||pl.y<H-3)return null;const i=arena.paths.findIndex((p,i)=>Math.abs(p+.5-pl.x)<1.2&&!tis.some(t=>t.path===i&&t.burnt));return i<0?null:i};
 function ablate(i){st.cool=.6;const x=arena.paths[i]+.5;parts.push({k:'ring',x,y:H-3,l:.5,m:.5});
- if(i!==arena.live){say('Wrong sheath, and the burn hurt you. Wait for the next beat and find the spark on the floor.',5);return hurt()}
+ if(i!==arena.live){st.inv=0;say('Wrong sheath, and the burn hurt you. Wait for the next beat and find the spark on the floor.',5);return hurt()}
  for(const t of tis)if(t.path===i)t.burnt=true;beep(900,200,.5,'sawtooth',.06);arena.left--;const rest=[0,1,2,3,4].filter(k=>k!==i&&!tis.some(t=>t.path===k&&t.burnt));
  if(!arena.left){arena.live=-1;finish('Every shortcut is gone. Beats now reach the ventricle only through the node.')}else{arena.live=rest[Math.random()*rest.length|0];say(`Pathway ablated. ${arena.left} left, and the shortcut has moved.`,5)}}
 const nearClot=()=>{let b=null,d=2.9;for(const k of clot)if(k.on){const q=Math.hypot(k.x+.5-pl.x,k.y+.5-pl.y+.5);if(q<d){d=q;b=k}}return b};
@@ -827,7 +825,7 @@ const jump=v=>{if(v&&!inp.j)pl.buf=.12;inp.j=v};
 const K={ArrowLeft:'l',KeyA:'l',ArrowRight:'r',KeyD:'r'};
 addEventListener('keydown',e=>{if(e.metaKey||e.ctrlKey||e.altKey)return;const k=K[e.code];if(st.mode!=='play')return;if(k)inp[k]=true;else if(['Space','ArrowUp','KeyW'].includes(e.code)){if(!e.repeat)jump(true)}else if(e.code==='KeyX'||e.code==='KeyJ'){if(!e.repeat)pace()}else return;e.preventDefault()});
 addEventListener('keyup',e=>{const k=K[e.code];if(k)inp[k]=false;else if(['Space','ArrowUp','KeyW'].includes(e.code))jump(false)});
-const off=()=>{inp.l=inp.r=false;jump(false);for(const b of document.querySelectorAll('#deck .on'))b.classList.remove('on')};addEventListener('blur',off);document.addEventListener('visibilitychange',off);
+const off=()=>{inp.l=inp.r=false;jump(false);for(const b of document.querySelectorAll('#deck .on'))b.classList.remove('on')};addEventListener('blur',off);document.addEventListener('visibilitychange',()=>{off();if(document.hidden){if(st.mode==='play')menu();if(hush)hush.pause();if(ac&&ac.suspend){const p=ac.suspend();if(p&&p.catch)p.catch(()=>{})}}else if(hush&&!muted&&st.mode==='play')session()});
 /* Left and right share one pad, so a thumb can slide between them */
 const press=(el,down,move,up)=>{let id=null;
  if(window.PointerEvent){
@@ -843,7 +841,7 @@ const slide=x=>{const r=x>$('br').getBoundingClientRect().left-5;inp.r=r;inp.l=!
 press($('bl').parentNode,slide,slide,()=>{inp.l=inp.r=false;$('bl').classList.remove('on');$('br').classList.remove('on')});
 const bind=(b,d,u)=>press(b,()=>{b.classList.add('on');d()},()=>{},()=>{b.classList.remove('on');if(u)u()});
 bind($('bj'),()=>jump(true),()=>jump(false));bind($('bp'),pace);
-document.addEventListener('contextmenu',e=>e.preventDefault());
+document.addEventListener('contextmenu',e=>{if(!e.target.closest('#about,a'))e.preventDefault()});
 $('mute').onclick=()=>{muted=!muted;session();$('wv').setAttribute('d',muted?'M16 9l6 6M22 9l-6 6':'M16 9q2.5 3 0 6M18.5 6.5q5 5.500 0 11');$('mute').setAttribute('aria-pressed',muted);$('mute').blur()};
 const TITLE=$('msg').textContent;
 /* Menu pauses a running level; Resume carries on from the same moment */
@@ -875,7 +873,9 @@ function ringDraw(){const k=$('ringc'),q=k.getContext('2d'),d=Math.min(2,deviceP
 tab(0);
 /* ---------- Loop ---------- */
 const DT=1/120;let prev=0,cost=0,rate=16,last=0,acc=0,bad=false,started=false;
-function frame(n){acc+=Math.min(.1,(n-last)/1000||0);last=n;while(acc>=DT){if(st.mode!=='paused')step(DT);acc-=DT}requestAnimationFrame(frame);const gap=n-prev;prev=n;
+function frame(n){acc+=Math.min(.1,(n-last)/1000||0);last=n;requestAnimationFrame(frame);
+ try{while(acc>=DT){acc-=DT;if(st.mode!=='paused')step(DT)}}catch(e){acc=0;if(!bad){bad=true;say('Game error: '+e.message,60)}}
+ const gap=n-prev;prev=n;
  if(!$('about').hidden){if(!secs[2].hidden){for(let i=0,k=Math.min(24,Math.round(gap*.24));i<k;i++)ringTick(1/240);ringDraw()}return} // About covers the game, so skip drawing it
  try{const t0=performance.now();draw(n);
  /* Too slow for this device: drop the light and most of the blood cells */
